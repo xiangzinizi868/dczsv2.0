@@ -1,8 +1,47 @@
 @import "tailwindcss";
 
 :root {
-  --background: #f8f1e7;
-  --foreground: #2d241f;
+  --color-primary: #d85a30;
+  --color-primary-light: #fbeae3;
+  --color-primary-dark: #b8451f;
+  --color-bg: #faf9f6;
+  --color-card: #ffffff;
+  --color-card-sub: #f5f3ee;
+  --color-text: #2b2b28;
+  --color-text-sub: #8a8678;
+  --color-text-disabled: #c4c1b8;
+  --color-border: #ece9e2;
+  --color-meat: #faece7;
+  --color-meat-text: #993d1f;
+  --color-veg: #eaf3de;
+  --color-veg-text: #3d6020;
+  --color-soup: #e6f1fb;
+  --color-soup-text: #1a5490;
+  --color-staple: #faeeda;
+  --color-staple-text: #854f0b;
+  --color-success: #3d9142;
+  --color-warning: #c77b1e;
+  --color-danger: #c0392b;
+  --font-title-size: 22px;
+  --font-card-title-size: 17px;
+  --font-body-size: 15px;
+  --font-sub-size: 13px;
+  --font-tag-size: 12px;
+  --space-page: 16px;
+  --space-card: 16px;
+  --space-gap: 12px;
+  --space-sm: 8px;
+  --space-xs: 4px;
+  --space-section: 24px;
+  --radius-card: 12px;
+  --radius-btn: 8px;
+  --radius-pill: 999px;
+  --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.06);
+  --shadow-bar: 0 -1px 4px rgba(0, 0, 0, 0.05);
+  --background: var(--color-bg);
+  --foreground: var(--color-text);
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
 }
 
 @theme inline {
@@ -18,12 +57,40 @@
 
 html {
   min-height: 100%;
-  background: var(--background);
+  background: var(--color-bg);
 }
 
 body {
   min-height: 100%;
-  background: var(--background);
-  color: var(--foreground);
+  background: var(--color-bg);
+  color: var(--color-text);
   font-family: var(--font-geist-sans), "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-size: var(--font-body-size);
+  line-height: 1.5;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  min-height: 44px;
+}
+
+.safe-bottom {
+  padding-bottom: max(1rem, var(--safe-bottom));
+}
+
+.safe-top {
+  padding-top: var(--safe-top);
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
 }
